@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Женское время — Sonata Fitness, Симферополь</title>
+<link rel="icon" href="img/logo.webp">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Forum&family=Golos+Text:wght@400;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<style>
+.women main{overflow:auto}
+.wom{width:100%;max-width:1630px;margin:0 auto;display:flex;flex-direction:column;flex:1 0 auto}
+.w-hero{display:grid;grid-template-columns:2fr 3fr;gap:clamp(20px,3vw,48px);align-items:center;flex:0 0 clamp(150px,25vh,330px)}
+.w-eyebrow{display:flex;align-items:center;gap:20px;font-size:.8em;letter-spacing:.3em;text-transform:uppercase;color:var(--mute)}
+.w-eyebrow::after{content:"";width:min(160px,12vw);height:1px;background:var(--gold);opacity:.6}
+.women h1{font-size:min(4.8vw,11vh);line-height:1.05;margin:.15em 0 .3em;white-space:nowrap}
+.w-sub{font:italic min(1.7em,3.4vh)/1.35 Forum,serif;margin:0}
+.pic{position:relative;overflow:hidden;border-radius:15px;border:1px solid var(--line);min-height:160px;background:var(--card)}
+.pic::before{content:"Фото";position:absolute;inset:0;display:grid;place-items:center;color:var(--mute)}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.w-hero .pic{height:100%;border-radius:18px}
+.w-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,1.4vw,24px);margin-top:clamp(12px,3vh,36px);flex:1 0 auto}
+.wcard{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,.8fr);gap:clamp(12px,1.4vw,24px);padding:min(3vh,26px) clamp(14px,1.5vw,26px);border:1px solid #d9bd9399;border-radius:15px}
+.wcard>div:first-child{display:flex;flex-direction:column;justify-content:center;min-width:0}
+.wcard h3{font-size:min(1.9em,3.6vh);line-height:1.05;margin:0 0 1.5vh}
+.wcard p{margin:0;font-size:min(1em,2.1vh)}
+.wcard .it{font:italic min(1.1em,2.2vh)/1.35 Forum,serif;color:var(--mute)}
+.rule{width:110px;height:1px;background:var(--gold);opacity:.6;margin:1.5vh 0}
+.ico{display:flex;align-items:center;gap:14px;margin-bottom:1.2vh;font-size:min(.9em,1.9vh)}
+.ico i{flex:none;width:min(44px,5vh);height:min(44px,5vh);border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold)}
+.ico svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.slot{border:1px solid var(--gold);border-radius:12px;padding:min(1.8vh,16px) 12px;margin-bottom:1.2vh;text-align:center;font-size:min(1.2em,2.5vh)}
+.women footer{border-top:1px solid var(--line)}
+@media(max-width:1099px){.w-cards{grid-template-columns:1fr 1fr}.wcard:last-child{grid-column:1/-1}}
+@media(max-width:700px){.w-hero{grid-template-columns:1fr;flex-basis:auto}.w-hero .pic{aspect-ratio:16/10;height:auto}.women h1{white-space:normal;font-size:12vw}.w-sub br{display:none}.w-cards{grid-template-columns:1fr}.wcard{grid-template-columns:1fr}.wcard .pic{aspect-ratio:16/10;min-height:0}}
+</style>
+</head>
+<body class="fit women">
+<header>
+<a class="logo" href="index.html"><img src="img/logo.webp" alt="Sonata Fitness, на главную"><span>Sonata Fitness</span></a>
+<input type="checkbox" id="menu"><label class="burger" for="menu">Меню</label>
+<nav>
+<a href="uslugi.html">Абонементы</a>
+<a href="zhenskoe.html" aria-current=page>Женское время</a>
+<a href="trenery.html">Наши тренеры</a>
+<a href="dostizheniya.html">Ваши достижения</a>
+<a href="otzyvy.html">Отзывы</a>
+</nav>
+</header>
+<main class="page">
+<div class="wom">
+<section class="w-hero">
+<div>
+<div class="w-eyebrow">Специальный формат</div>
+<h1>Женское время</h1>
+<p class="w-sub">Забота о себе, комфорт и поддержка<br>в атмосфере единомышленниц</p>
+</div>
+<div class="pic"><img src="img/women/women0.jpg" alt="Тренировка в женское время" onerror="this.remove()"></div>
+</section>
+<section class="w-cards">
+<article class="wcard">
+<div>
+<h3>Что такое<br>женские часы?</h3>
+<p>Это определенное время, когда в зал допускаются только женщины.</p>
+<div class="rule"></div>
+<p class="it">Женские часы созданы для тех, кому важны комфорт, уважение и личные границы.</p>
+</div>
+<div class="pic"><img src="img/women/women1.jpg" alt="" onerror="this.remove()"></div>
+</article>
+<article class="wcard">
+<div>
+<h3>Кому они<br>подходят?</h3>
+<div class="ico"><i><svg viewBox="0 0 24 24"><path d="M12 5c2 3 2 7 0 10-2-3-2-7 0-10zM5 9c3 0 6 2 7 6-3 0-6-2-7-6zM19 9c-3 0-6 2-7 6 3 0 6-2 7-6zM12 15v4"/></svg></i><span>покрытым девушкам</span></div>
+<div class="ico"><i><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg></i><span>тем, кому некомфортно заниматься в присутствии мужчин</span></div>
+<div class="ico"><i><svg viewBox="0 0 24 24"><path d="M4 9v6M7 7v10M17 7v10M20 9v6M7 12h10"/></svg></i><span>для тех, кому важна мотивация и поддержка</span></div>
+<div class="rule"></div>
+<p class="it">Комфорт — это основа эффективных тренировок</p>
+</div>
+<div class="pic"><img src="img/women/women2.jpg" alt="" onerror="this.remove()"></div>
+</article>
+<article class="wcard">
+<div>
+<h3>Женские часы</h3>
+<div class="slot">вт, чт, сб</div>
+<div class="slot">с 13:00 до 16:00</div>
+<div class="rule"></div>
+<p class="it">Без лишнего напряжения — только вы и тренировка</p>
+</div>
+<div class="pic"><img src="img/women/women3.jpg" alt="" onerror="this.remove()"></div>
+</article>
+</section>
+</div>
+</main>
+<footer><span>Sonata Fitness. Современность. Уважение. Гармония.</span><span>Симферополь, ул. Исмаила Булатова, 25</span><a href="tel:+79790732393">+7 979 073-23-93</a></footer>
+<div class="bar"><a class="b" href="tel:+79790732393">Позвонить</a><a class="b main" href="uslugi.html">Абонементы</a></div>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

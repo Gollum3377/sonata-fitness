@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Абонементы — Sonata Fitness, Симферополь</title>
+<link rel="icon" href="img/logo.webp">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Forum&family=Golos+Text:wght@400;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="fit">
+<header>
+<a class="logo" href="index.html"><img src="img/logo.webp" alt="Sonata Fitness, на главную"><span>Sonata Fitness</span></a>
+<input type="checkbox" id="menu"><label class="burger" for="menu">Меню</label>
+<nav>
+<a href="uslugi.html" aria-current=page>Абонементы</a>
+<a href="zhenskoe.html">Женское время</a>
+<a href="trenery.html">Наши тренеры</a>
+<a href="dostizheniya.html">Ваши достижения</a>
+<a href="otzyvy.html">Отзывы</a>
+</nav>
+</header>
+<main class="page">
+<h2>Абонементы и услуги</h2>
+<div class="book">
+<div><div class="tabs" id="tabs"></div><div id="list"></div></div>
+<div class="card">
+<h3>Ваша запись</h3>
+<label>Имя<input id="nm" autocomplete="name"></label>
+<label>Телефон<input id="ph" type="tel" autocomplete="tel"></label>
+<label>Дата<input id="d" type="date"></label>
+<label>Время (8:00–22:00)<input id="t" type="time" min="08:00" max="22:00"></label>
+<p id="sum"></p>
+<label><input type="checkbox" id="ok"> Даю <a href="consent.html" target="_blank">согласие на обработку персональных данных</a>. <a href="privacy.html" target="_blank">Политика конфиденциальности</a></label>
+<p class="err" id="err" role="alert"></p><p class="ok" id="done" role="status"></p>
+<button class="b main" id="go">Отправить запись</button>
+</div>
+</div>
+</main>
+<footer><span>Sonata Fitness, Симферополь, ул. Исмаила Булатова, 25</span><a href="tel:+79790732393">+7 979 073-23-93</a></footer>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/booking.js"></script>
+</body>
+</html>
